@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ComfyUI & model weights (do not commit to GitHub)
+ComfyUI/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Archives & local overrides
+dist/
+*.tar.gz
+*.zip
+.env.local
+.DS_Store
